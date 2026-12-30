@@ -1,0 +1,9 @@
+name: sv_pipeline
+channels:
+  - conda-forge
+  - bioconda
+  - defaults
+dependencies:
+  - sniffles=2.8.1
+  - truvari
+  - htslib        # provides tabix
